@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 
-const API_BASE_URL = 'http://localhost:8000/api';
+const API_BASE_URL = 'https://nirbhayanet.onrender.com/api';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('dashboard');
@@ -29,7 +29,7 @@ export default function App() {
 
   const checkBackendConnection = async () => {
     try {
-      const res = await fetch('http://localhost:8000/');
+      const res = await fetch('https://nirbhayanet.onrender.com/');
       if (res.ok) {
         setBackendStatus('Connected to FastAPI 🚀');
       } else {
